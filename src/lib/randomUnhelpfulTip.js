@@ -141,4 +141,6 @@ export const tip = [
     "Crazy? I was crazy once, they locked me in a room, a rubber room, a rubber room with rats, and rats make me crazy.",
     "@redspacecat is remaking Geometry Dash in Snail IDE, with level sharing!",
     'There is a lot of tips because i got them from scratch mods!'
+    'KTWNumberMod has an originchats server that you can join at https://originchats.com/app/keyethewizardshost.host.originchats.com/general'
+
 ];
