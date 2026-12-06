@@ -59,7 +59,7 @@ export const tip = [
     "apfelmus.",
     "there's another username easter egg that isn't \"your mom\".",
     "Did you know? 1981 was the year that",
-    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
     "i'm not running out of tips",
     "lol",
     "ktwnumbermod was originally supposed to be a penguinmod version of snail ide",
