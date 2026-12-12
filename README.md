@@ -4,7 +4,7 @@ Snail IDE: src/lib/default-project/592bae6f8bb9c8d88401b54ac431f7b6.svg is based
 
 KTWNumberMod: [Numberblocks 1-100](https://scratch.mit.edu/projects/1268809628) was made by [clanito12](https://scratch.mit.edu/users/clanito12/) on Scratch and I put into my backpack and made it in my 1st project with NumberBlock KTW is [this.](https://scratch.mit.edu/projects/1350594661/)
 
-Ketey IDE: Pebble (dandys world) was made by [155Jose](https://scratch.mit.edu/users/155Jose/) and I put it into my backpack and made this! [Here is the project link. Or, click here.](https://scratch.mit.edu/projects/1312200359/) https://scratch.mit.edu/projects/1312200359/
+Ketey IDE: Pebble sprite (dandys world) was made by [k062815](https://scratch.mit.edu/users/k062815/) and I put it into my backpack and made this! [Here is the project link. Or, click here.](https://scratch.mit.edu/projects/1312200359/) https://scratch.mit.edu/projects/1312200359/
 ## Setup
 to run ktwnumbermod on your computer, you'll need nvm (node version manager).<br>
 type ``nvm install 16`` then ``nvm use 16`` in your terminal. (if your on windows, accept the uac prompts)<br>
