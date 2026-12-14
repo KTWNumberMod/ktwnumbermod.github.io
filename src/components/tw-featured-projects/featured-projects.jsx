@@ -62,9 +62,9 @@ class FeaturedProjects extends React.Component {
                         >
                             <div className={styles.openerContent}>
                                 <FormattedMessage
-                                    defaultMessage="Click to view uploaded projects."
-                                    description="Text to view featured projects"
-                                    id="tw.viewFeaturedProjects"
+                                    defaultMessage="Click to view uploaded projects from Snail IDE."
+                                    description="Text to view uploaded projects"
+                                    id="tw.viewUploadedProjects"
                                 />
                             </div>
                         </div>
