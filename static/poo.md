@@ -89,3 +89,7 @@ im thinking about making a page to read this entire file cuz why not
 
 - EDIT 29 (someCatInTheWorld) 25/8/2024 AEST
 - Added preliminal error handling.
+
+- EDIT 30 (amadoucdiop-sketch) 19/12.26 
+- i added new features
+[more poos](/morepoos.md)
